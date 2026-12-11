@@ -66,4 +66,4 @@ Wokwi simulation: https://wokwi.com/projects/483016958883769345
 - Develop a smartphone control interface.
 
 ## Author
-ECE Student
+SABARIRAJA B K
